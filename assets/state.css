@@ -69,3 +69,12 @@ footer{margin-top:36px}
 .statehero h1{font-size:60px}
 .wrap{padding:36px 40px 0}
 }
+.lead{margin-top:10px;font-size:16px;line-height:1.5;color:#ffffffe0}
+.lead a,.fine a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.schedwrap{margin-top:16px;overflow-x:auto}
+.sched{width:100%;max-width:560px;border-collapse:separate;border-spacing:0;border-radius:18px;overflow:hidden;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);font-size:15px}
+.sched caption{caption-side:top;text-align:left;font-size:13.5px;color:#ffffffc4;font-weight:500;padding:0 0 8px}
+.sched th,.sched td{padding:9px 16px;text-align:left;border-top:1px solid rgba(255,255,255,.14)}
+.sched thead th{border-top:0;font-size:13.5px;font-weight:600;color:#ffffffc4}
+.sched tbody th{font-weight:600}
+.fine{margin-top:12px;font-size:13.5px;line-height:1.5;color:#ffffffcc}
