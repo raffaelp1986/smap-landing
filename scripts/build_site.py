@@ -541,7 +541,7 @@ def render_page(slug: str, st: dict, counts: dict, summary: dict | None, now: dt
                 <span class="hair" aria-hidden="true"></span>
                 <div class="stat"><b>{fmt_count(counts["online"])}</b><span>Online EBT retailers</span></div>
                 <span class="hair" aria-hidden="true"></span>
-                <div class="stat"><b>{fmt_count(counts["rmp"])}</b><span>Restaurant Meals Program sites</span></div>
+                <div class="stat"><b>{fmt_count(counts["rmp"])}</b><span>Restaurant Meals</span></div>
               </div>
               <ol class="cardpoints"><li>{e(rmp_point)}</li><li>{e(point2)}</li></ol>
               <div class="chiprow">

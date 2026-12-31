@@ -138,8 +138,10 @@ def main() -> int:
                 errors.append(f"{slug}: stores card has an App Store badge")
         if 'class="notice"' in html:
             errors.append(f"{slug}: notice row still present")
-        if "Restaurant Meals Program sites" not in vis:
-            errors.append(f"{slug}: missing Restaurant Meals Program sites label")
+        if "<span>Restaurant Meals</span>" not in html:
+            errors.append(f"{slug}: missing Restaurant Meals label")
+        if "Restaurant Meals Program sites" in vis:
+            errors.append(f"{slug}: old Restaurant Meals Program sites label still present")
         if "Restaurants that take EBT" in vis:
             errors.append(f"{slug}: old restaurants label still present")
         if "hot prepared foods, or non food items" in vis:
@@ -168,7 +170,7 @@ def main() -> int:
             if f"Official {name} SNAP site" not in vis:
                 errors.append(f"{slug}: missing official SNAP site link")
         if slug == "new-jersey":
-            if not re.search(r"<b>0</b><span>Restaurant Meals Program sites</span>", html):
+            if not re.search(r"<b>0</b><span>Restaurant Meals</span>", html):
                 errors.append("new-jersey: restaurants count must be 0")
         if slug == "louisiana":
             if "Louisiana SNAP &amp; EBT Stores and Benefits" not in html and "Louisiana SNAP & EBT Stores and Benefits" not in html:
