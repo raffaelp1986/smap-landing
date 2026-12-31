@@ -1,0 +1,54 @@
+/* SNAP at a Glance redesign: final mock */
+
+/* section card style, applies to every card on the state page (stores, At a Glance, updates, FAQ, other states) */
+.glass.sec{
+  border-radius:28px;
+  background:transparent;
+  border:1px solid rgba(255,255,255,.18);
+  box-shadow:inset 0 1px rgba(255,255,255,.14);
+  backdrop-filter:blur(24px);
+  -webkit-backdrop-filter:blur(24px);
+  padding:28px 22px;
+}
+.glass.sec h2{font-size:28px;font-weight:600;line-height:1.14;letter-spacing:-.022em}
+@media(min-width:768px){
+  .glass.sec{padding:40px 44px}
+  .glass.sec h2{font-size:34px;line-height:1.12}
+}
+
+.glance .facts{align-items:stretch}
+.glance .fact{display:flex;flex-direction:column;padding:16px;background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);border-radius:18px}
+.glance .fact .lbl{display:flex;align-items:center;gap:6px;min-height:18px;font-size:13px;line-height:18px;font-weight:500;color:#ffffffc4}
+.glance .fact dd{margin:6px 0 0;font-size:22px;line-height:27px;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+.glance .fact dd.big{font-size:22px;font-weight:700;letter-spacing:-.02em}
+.glance .fact dd.note{margin-top:6px;font-size:13.5px;line-height:18px;font-weight:400;letter-spacing:0;color:#ffffffd6}
+.glance .fact a{white-space:nowrap}
+
+/* info icon and popover */
+.glance .fact.prog{position:relative}
+.infowrap{display:inline-flex}
+.info{position:relative;width:24px;height:24px;margin:-3px -4px;padding:0;border:0;border-radius:50%;background:transparent;color:#ffffffd9;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.info::before{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%);border-radius:50%}
+.info svg{display:block;width:16px;height:16px;border-radius:50%;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.info:hover svg,.info[aria-expanded="true"] svg{background:rgba(255,255,255,.22)}
+.info:focus-visible{outline:2px solid #fff;outline-offset:1px}
+.tip{position:absolute;z-index:5;top:42px;left:10px;right:10px;width:auto;padding:10px 12px;border-radius:14px;background:#0E2F7A;border:1px solid rgba(255,255,255,.24);box-shadow:0 14px 34px #000f3c59;font-size:13.5px;line-height:18px;font-weight:400;color:#fff;text-wrap:pretty}
+.tip[hidden]{display:none}
+
+/* action list: one glass tile, two rows, hairline divider */
+.glance .actions{display:grid;grid-template-columns:1fr;gap:0;margin-top:12px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);overflow:hidden}
+.glance .action{display:flex;align-items:center;gap:12px;min-height:54px;padding:0 16px;color:#fff;font-size:16px;font-weight:600;letter-spacing:-.01em}
+.glance .action+.action{border-top:1px solid rgba(255,255,255,.14)}
+.glance .action .ico{flex:none;opacity:.92}
+.glance .action .t{flex:1;min-width:0}
+.glance .action .go{flex:none;opacity:.7}
+.glance .action:hover{background:rgba(255,255,255,.08)}
+.glance .action:focus-visible{outline:2px solid #fff;outline-offset:-3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+@media(min-width:768px){
+  .glance .facts{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto auto;column-gap:12px;row-gap:0}
+  .glance .fact{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:6px;align-content:start;padding:16px 18px}
+  .glance .fact dd,.glance .fact dd.note{margin-top:0}
+  .glance .action{min-height:56px;padding:0 18px}
+}

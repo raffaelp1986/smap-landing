@@ -1,0 +1,104 @@
+
+/* Option D: one glass layer, stats as type, phone bleeds off the card edge */
+.stores.d{position:relative;display:grid;grid-template-columns:1fr;gap:0;overflow:hidden;
+  border-radius:28px;background:transparent;border:1px solid rgba(255,255,255,.18);
+  box-shadow:inset 0 1px rgba(255,255,255,.14);padding:28px 22px 0}
+.d .storestxt{position:relative;z-index:1;padding:0;min-width:0}
+.stores.d h2{font-size:28px;font-weight:600;line-height:1.14;letter-spacing:-.022em;margin:0}
+.d .stats{display:flex;align-items:flex-start;margin-top:24px}
+.d .stat{min-width:0}
+.d .stat b{display:block;font-size:48px;font-weight:600;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:#fff}
+.d .stat span{display:block;margin-top:8px;font-size:14px;line-height:1.3;font-weight:500;color:rgba(255,255,255,.88)}
+.d .hair{flex:none;width:1px;height:40px;margin:4px 22px 0;background:rgba(255,255,255,.2)}
+.stores.d p{margin-top:28px;font-size:15px;line-height:1.5;color:rgba(255,255,255,.88);max-width:none}
+.d .chiprow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:16px}
+.d .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.d .chips li{display:inline-flex;align-items:center;height:28px;padding:0 11px;font-size:13px;font-weight:500;line-height:1;
+  border-radius:999px;background:transparent;border:1px solid rgba(255,255,255,.22);color:#fff;white-space:nowrap}
+.d .chips li.more{display:none}
+.d .chips li:nth-child(n+5):not(.moretxt){display:none}
+.d .chips li.moretxt{height:28px;padding:0 2px;border:0;background:transparent;font-size:13px;font-weight:500;color:rgba(255,255,255,.88)}
+.d .chips li.moretxt.desk{display:none}
+.d .moretxt.desk{display:none}
+.d .storesimg{position:relative;display:block;height:228px;overflow:visible;margin-top:28px}
+.d .storesimg picture{display:block;line-height:0;position:absolute;top:0;left:50%;transform:translateX(-50%);width:72%;max-width:280px}
+.d .storesimg img{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 30px rgba(0,12,50,.32))}
+@media(min-width:768px){
+  .stores.d{grid-template-columns:minmax(0,7fr) minmax(0,5fr);height:400px;padding:0;align-items:stretch}
+  .stores.d h2{font-size:34px;line-height:1.12}
+  .d .storestxt{align-self:center;padding:0 12px 0 44px}
+  .d .stat b{font-size:52px}
+  .d .hair{margin:6px 28px 0}
+  .d .chiprow{width:calc(100% + 76px)}
+  .d .chips{gap:6px}
+  .d .chips li{padding:0 9px}
+  .d .chips li.moretxt{padding:0 2px}
+  .d .chips li:nth-child(n+5):not(.moretxt){display:inline-flex}
+  .d .chips li:nth-child(n+7):not(.moretxt){display:none}
+  .d .chips li.moretxt.mob{display:none}
+  .d .chips li.moretxt.desk{display:inline-flex}
+  .d .storesimg{margin-top:0;height:100%}
+  .d .storesimg picture{top:56px;left:auto;right:48px;transform:none;width:252px;max-width:none}
+  .d .storesimg img{width:100%;max-width:none}
+}
+
+
+/* Latest SNAP updates block (mock for review) */
+.uhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 12px}
+.aitag{flex:none;display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);font-size:12.5px;font-weight:600;letter-spacing:-.005em;color:#fff;white-space:nowrap}
+.aitag svg{flex:none;color:#bcd4ff}
+.ulist{list-style:none;margin-top:10px}
+.ulist li{display:grid;grid-template-columns:22px 1fr;column-gap:4px;align-items:start;padding:12px 0;border-top:1px solid rgba(255,255,255,.14)}
+.ulist li:first-child{border-top:0}
+.ulist li:last-child{padding-bottom:4px}
+.unum{font-size:15.5px;line-height:1.5;font-weight:700;color:#fff}
+.ulist p{font-size:15.5px;line-height:1.5;color:#ffffffe0}
+.ulist strong{font-weight:700;color:#fff}
+.umeta{margin-top:12px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18)}
+.uupdated{font-size:13.5px;line-height:1.5;font-weight:600;color:#ffffffd6}
+.unote{margin-top:4px;font-size:13px;line-height:1.5;color:#ffffffb8}
+.unote a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+@media(min-width:768px){
+.ulist{margin-top:12px}
+.ulist li{grid-template-columns:26px 1fr;padding:13px 0}
+.unum,.ulist p{font-size:16px}
+}
+.uhead{flex-wrap:nowrap;align-items:flex-start}
+.uhead h2{flex:1 1 0;min-width:0}
+.aitag{margin-top:1px}
+@media(min-width:768px){.uhead{align-items:center}.aitag{margin-top:0}}
+
+/* Round 3: third stat, Restaurant Meals Program */
+
+/* Round 3: third stat, Restaurant Meals Program */
+.d .stats3{display:grid;grid-template-columns:auto auto auto auto auto;justify-content:start;align-items:start;column-gap:0}
+.d .stats3 .stat{position:relative;padding:0 18px;min-width:max-content}
+.d .stats3 .stat:first-child{padding-left:0}
+.d .stats3 .hair{display:block;width:1px;height:40px;margin:4px 18px 0;background:rgba(255,255,255,.2)}
+.d .stats3 .stat b{font-size:48px}
+.d .rmpnote{margin-top:12px;font-size:13px;line-height:1.4;font-weight:500;color:rgba(255,255,255,.88);max-width:none}
+@media(max-width:767px){
+  .d .stats3{grid-template-columns:auto auto auto;row-gap:16px}
+  .d .stats3 .stat{min-width:auto;padding:0}
+  .d .stats3 .stat:nth-of-type(3){grid-column:1 / -1;padding-left:0;margin-top:2px}
+  .d .stats3 .hair:nth-of-type(2){display:none}
+  
+}
+@media(min-width:768px){
+  .d .stats3 .stat{padding:0}
+  .d .stats3 .hair{margin:6px 28px 0}
+  .d .stats3 .stat:first-child{padding-left:0}
+  .d .stats3 .stat b{font-size:52px}
+  
+  .d.rmp .chiprow{width:calc(100% + 96px)}
+  .stores.d.rmp{height:auto;min-height:400px}
+  .d.rmp .storesimg{min-height:400px}
+}
+
+/* v2: RMP sub line under the third stat (RMP states) */
+.d .stat .sub2{display:block;margin-top:3px;font-size:13px;line-height:1.35;font-weight:400;color:rgba(255,255,255,.9)}
+.d .rmpnote{color:rgba(255,255,255,.9)}
+
+/* Sources line size rules from the updates block mock */
+.usources{margin-top:4px;font-size:13px;line-height:1.5;color:#ffffffe6}
+.usources a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
