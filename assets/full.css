@@ -1,0 +1,92 @@
+
+/* Review fixes: small text about 0.9 opacity, 44px tap targets */
+.crumbs ol{color:#ffffffe6}
+.crumbs .sep{opacity:1;color:#ffffffe6}
+.glance .fact .lbl{color:#ffffffe6}
+.glance .fact dd.note{color:#ffffffe6}
+.notice{color:#ffffffe6}
+.uupdated,.unote,.usources{color:#ffffffe6}
+.disc{color:#ffffffe6}
+.dl{height:44px}
+.st{height:44px}
+.unote a,.usources a,.notice a{display:inline-block;padding:2px 0}
+.d .stat span,.d .chips li.moretxt{color:rgba(255,255,255,.9)}
+.faq summary{min-height:44px;align-items:center}
+.faq summary::after{margin-top:0}
+.faq[open] summary::after{margin-top:4px}
+
+/* v2: one outer card style for every section card */
+.glass.sec{border-radius:28px;background:transparent;border:1px solid rgba(255,255,255,.18);
+  box-shadow:inset 0 1px rgba(255,255,255,.14);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);
+  padding:28px 22px}
+.glass.sec h2{font-size:28px;font-weight:600;line-height:1.14;letter-spacing:-.022em}
+.wrap{gap:18px}
+/* stores card: same top and side padding, bottom stays open so the phone bleeds off the edge */
+.stores.d{padding:28px 22px 0}
+@media(min-width:768px){
+  .glass.sec{padding:40px 44px}
+  .glass.sec h2{font-size:34px;line-height:1.12}
+  .wrap{gap:22px}
+  .stores.d{padding:40px 0 40px}
+  .d .storestxt{align-self:center;padding:0 12px 0 44px}
+  .d .storesimg{margin-top:-40px;margin-bottom:-40px;height:auto;align-self:stretch}
+  .d .storesimg picture{top:56px}
+  .stores.d.rmp{min-height:420px}
+}
+/* inner items stay light */
+.st{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}
+.st.current{background:rgba(255,255,255,.18)}
+.statesec h2{font-size:22px}
+@media(min-width:768px){.statesec h2{font-size:26px}}
+
+/* v2: keep the third stat and its sub line inside the text column, clear of the phone */
+@media(min-width:768px){
+  .d.rmp .storestxt{align-self:start}
+  .d .stats3{grid-template-columns:auto auto auto auto minmax(0,1fr)}
+  .d .stats3 .stat{min-width:0}
+  .d .stats3 .stat span{white-space:nowrap}
+  .d.rmp .chiprow{width:calc(100% + 84px)}
+}
+@media(min-width:768px){
+  .stores.d{grid-template-columns:minmax(0,1fr) 324px}
+  .d .chiprow,.d.rmp .chiprow{width:auto}
+}
+
+/* CA RMP sub line, moved under the stats row: keep the 13px sub line size so it stays one line */
+.stores.d p.rmpnote.subline{font-size:13px;font-weight:400;line-height:1.35;margin-top:12px}
+@media(min-width:768px){
+  .stores.d{height:auto;min-height:400px}
+  .d .storestxt{padding-top:40px;padding-bottom:40px}
+  .d .storesimg{min-height:400px}
+}
+.d .cardpoints{list-style:none;counter-reset:cp;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.d .cardpoints li{counter-increment:cp;display:grid;grid-template-columns:22px 1fr;column-gap:4px;align-items:start;font-size:15px;line-height:1.5;color:rgba(255,255,255,.9)}
+.d .cardpoints li::before{content:counter(cp) ".";font-size:15.5px;line-height:1.5;font-weight:700;color:#fff;font-variant-numeric:tabular-nums}
+.d .cardpoints + .chiprow{margin-top:22px}
+@media(min-width:768px){
+  .d .cardpoints li{grid-template-columns:26px 1fr}
+  .d .cardpoints li::before{font-size:16px}
+}
+
+/* FAQ group: the whole questions card collapses to its header */
+.faqgroup > summary{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer;list-style:none}
+.faqgroup > summary::-webkit-details-marker{display:none}
+.faqgroup > summary::marker{content:""}
+.faqgroup > summary h2{flex:1 1 auto;min-width:0}
+.faqgroup .faqcount{flex:none;font-size:14px;line-height:1.3;font-weight:500;color:rgba(255,255,255,.88);white-space:nowrap}
+.faqgroup > summary::after{content:"";flex:none;width:10px;height:10px;margin:0 4px 0 2px;border-right:2px solid rgba(255,255,255,.8);border-bottom:2px solid rgba(255,255,255,.8);transform:rotate(45deg);transition:transform .28s ease}
+.faqgroup[open] > summary::after{transform:rotate(-135deg)}
+.faqgroup > summary:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:8px}
+.faqgroup .faqs{margin-top:10px}
+.faqgroup{interpolate-size:allow-keywords}
+.faqgroup::details-content{overflow:hidden;height:0;transition:height .32s ease, content-visibility .32s allow-discrete}
+.faqgroup[open]::details-content{height:auto}
+@media (prefers-reduced-motion:reduce){
+  .faqgroup::details-content{transition:none}
+  .faqgroup > summary::after{transition:none}
+}
+
+/* Keep the earlier desktop stores card minimum at 400px */
+@media(min-width:768px){
+  .stores.d.rmp{min-height:400px}
+}

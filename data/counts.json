@@ -1,0 +1,98 @@
+{
+  "arizona": {
+    "snap_stores": 4700,
+    "rmp": 990,
+    "online": 34,
+    "source": "usda"
+  },
+  "california": {
+    "snap_stores": 30002,
+    "rmp": 6669,
+    "online": 68,
+    "source": "usda"
+  },
+  "florida": {
+    "snap_stores": 13814,
+    "rmp": 0,
+    "online": 35,
+    "source": "usda"
+  },
+  "georgia": {
+    "snap_stores": 8925,
+    "rmp": 0,
+    "online": 32,
+    "source": "usda"
+  },
+  "illinois": {
+    "snap_stores": 8908,
+    "rmp": 56,
+    "online": 41,
+    "source": "usda"
+  },
+  "louisiana": {
+    "snap_stores": 3898,
+    "rmp": 0,
+    "online": 25,
+    "source": "usda"
+  },
+  "michigan": {
+    "snap_stores": 9388,
+    "rmp": 369,
+    "online": 36,
+    "source": "usda"
+  },
+  "new-jersey": {
+    "snap_stores": 5230,
+    "rmp": 0,
+    "online": 39,
+    "source": "usda"
+  },
+  "new-york": {
+    "snap_stores": 15877,
+    "rmp": 489,
+    "online": 81,
+    "source": "usda"
+  },
+  "north-carolina": {
+    "snap_stores": 8772,
+    "rmp": 0,
+    "online": 33,
+    "source": "usda"
+  },
+  "ohio": {
+    "snap_stores": 9311,
+    "rmp": 0,
+    "online": 40,
+    "source": "usda"
+  },
+  "pennsylvania": {
+    "snap_stores": 9445,
+    "rmp": 0,
+    "online": 43,
+    "source": "usda"
+  },
+  "tennessee": {
+    "snap_stores": 6225,
+    "rmp": 0,
+    "online": 28,
+    "source": "usda"
+  },
+  "texas": {
+    "snap_stores": 19925,
+    "rmp": 0,
+    "online": 37,
+    "source": "usda"
+  },
+  "virginia": {
+    "snap_stores": 5992,
+    "rmp": 78,
+    "online": 32,
+    "source": "usda"
+  },
+  "washington": {
+    "snap_stores": 4767,
+    "rmp": 0,
+    "online": 28,
+    "source": "usda"
+  }
+}

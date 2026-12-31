@@ -1,0 +1,36 @@
+name: Refresh SNAP updates
+
+on:
+  schedule:
+    - cron: "0 11 * * *"
+    - cron: "0 15 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh counts and summaries
+        env:
+          SMAP_SUPABASE_ANON_KEY: ${{ secrets.SMAP_SUPABASE_ANON_KEY }}
+        run: python3 scripts/build_site.py
+      - name: Copy and structure checks
+        run: python3 scripts/check_copy.py
+      - name: Commit when changed
+        run: |
+          if git diff --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Refresh state SNAP counts and updates"
+          git push
