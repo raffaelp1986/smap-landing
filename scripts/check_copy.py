@@ -186,8 +186,10 @@ def main() -> int:
                 errors.append("louisiana: old January 12, 2028 restriction date")
             if "February 17, 2028" not in vis:
                 errors.append("louisiana: missing February 17, 2028 restriction date")
-        if slug == "illinois" and "Cook and Franklin counties" not in vis:
-            errors.append("illinois: RMP point must name Cook and Franklin counties")
+        if slug == "illinois" and "Illinois offers the Restaurant Meals Program, so eligible SNAP households, such as older adults age 60 or older, people with disabilities, people experiencing homelessness and their spouses, can use EBT for hot meals at participating restaurants." not in vis:
+            errors.append("illinois: RMP point must use statewide Restaurant Meals Program wording")
+        if slug == "illinois" and ("Cook and Franklin counties" in vis or "Cook County" in vis or "Franklin County" in vis):
+            errors.append("illinois: county limit wording still present")
         if slug == "virginia" and "carbonated sweetened beverages, such as soda and carbonated energy drinks" not in vis:
             errors.append("virginia: restriction sentence mismatch")
         if slug == "california":

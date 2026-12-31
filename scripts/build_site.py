@@ -39,7 +39,7 @@ RMP_YES = (
     "people with disabilities, people experiencing homelessness and their spouses, can use EBT for hot meals at participating restaurants."
 )
 RMP_IL = (
-    "Illinois offers the Restaurant Meals Program in Cook and Franklin counties, so eligible SNAP households, "
+    "Illinois offers the Restaurant Meals Program, so eligible SNAP households, "
     "such as older adults age 60 or older, people with disabilities, people experiencing homelessness and their spouses, "
     "can use EBT for hot meals at participating restaurants."
 )
