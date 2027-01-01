@@ -60,7 +60,7 @@
   .d .storesimg{min-height:400px}
 }
 .d .cardpoints{list-style:none;counter-reset:cp;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
-.d .cardpoints li{counter-increment:cp;display:grid;grid-template-columns:22px 1fr;column-gap:4px;align-items:start;font-size:15px;line-height:1.5;color:rgba(255,255,255,.9)}
+.d .cardpoints li{counter-increment:cp;display:grid;grid-template-columns:var(--cardpoints-marker) 1fr;column-gap:var(--cardpoints-gap);align-items:start;font-size:15px;line-height:1.5;color:rgba(255,255,255,.9)}
 .d .cardpoints li::before{content:counter(cp) ".";font-size:15.5px;line-height:1.5;font-weight:700;color:#fff;font-variant-numeric:tabular-nums}
 .d .cardpoints + .chiprow{margin-top:22px}
 @media(min-width:768px){
