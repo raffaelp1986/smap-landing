@@ -90,10 +90,3 @@
 @media(min-width:768px){
   .stores.d.rmp{min-height:400px}
 }
-
-/* Keep the middle Restaurant Meals count inside the card on narrow phones (RMP states only) */
-@media(max-width:389px){
-  .d .stats3.rmp-mid{grid-template-columns:auto auto minmax(0,1fr)}
-  .d .stats3.rmp-mid .hair{margin-left:12px;margin-right:12px}
-  .d .stats3.rmp-mid .stat b{font-size:42px}
-}
