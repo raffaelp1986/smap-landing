@@ -459,6 +459,22 @@ def render_page(slug: str, st: dict, counts: dict, summary: dict | None, now: dt
     store_href = f"https://apps.apple.com/app/apple-store/id6848365000?pt=126731534&amp;ct=smap_web_state_{token}&amp;mt=8"
     updates = updates_html(st, summary, now)
     n_faq = len(faqs)
+    hair = '<span class="hair" aria-hidden="true"></span>'
+    snap_stat = (
+        f'<div class="stat"><b>{fmt_count(counts["snap_stores"])}</b>'
+        f'<span>SNAP stores in {e(st["name"])}</span></div>'
+    )
+    online_stat = (
+        f'<div class="stat"><b>{fmt_count(counts["online"])}</b>'
+        f'<span>Online EBT retailers</span></div>'
+    )
+    rmp_stat = (
+        f'<div class="stat"><b>{fmt_count(counts["rmp"])}</b>'
+        f'<span>Restaurant Meals</span></div>'
+    )
+    rmp_mid = counts["rmp"] > 0
+    stats_cls = "stats stats3 rmp-mid" if rmp_mid else "stats stats3"
+    mid_stat, last_stat = (rmp_stat, online_stat) if rmp_mid else (online_stat, rmp_stat)
     return f"""<!doctype html>
 <html lang="en">
   <head>
@@ -536,12 +552,12 @@ def render_page(slug: str, st: dict, counts: dict, summary: dict | None, now: dt
           <section class="glass sec stores d rmp lay-a" aria-labelledby="stores-h">
             <div class="storestxt">
               <h2 id="stores-h">SNAP and EBT Stores in {e(st["name"])}</h2>
-              <div class="stats stats3">
-                <div class="stat"><b>{fmt_count(counts["snap_stores"])}</b><span>SNAP stores in {e(st["name"])}</span></div>
-                <span class="hair" aria-hidden="true"></span>
-                <div class="stat"><b>{fmt_count(counts["online"])}</b><span>Online EBT retailers</span></div>
-                <span class="hair" aria-hidden="true"></span>
-                <div class="stat"><b>{fmt_count(counts["rmp"])}</b><span>Restaurant Meals</span></div>
+              <div class="{stats_cls}">
+                {snap_stat}
+                {hair}
+                {mid_stat}
+                {hair}
+                {last_stat}
               </div>
               <ol class="cardpoints"><li>{e(rmp_point)}</li><li>{e(point2)}</li></ol>
               <div class="chiprow">
