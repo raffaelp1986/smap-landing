@@ -1,13 +1,13 @@
 
 /* Option D: one glass layer, stats as type, phone bleeds off the card edge */
-.stores.d{position:relative;display:grid;grid-template-columns:1fr;gap:0;overflow:hidden;
+.stores.d{--cardpoints-marker:22px;--cardpoints-gap:4px;position:relative;display:grid;grid-template-columns:1fr;gap:0;overflow:hidden;
   border-radius:28px;background:transparent;border:1px solid rgba(255,255,255,.18);
   box-shadow:inset 0 1px rgba(255,255,255,.14);padding:28px 22px 0}
 .d .storestxt{position:relative;z-index:1;padding:0;min-width:0}
 .stores.d h2{font-size:28px;font-weight:600;line-height:1.14;letter-spacing:-.022em;margin:0}
 .d .stats{display:flex;align-items:flex-start;margin-top:24px}
 .d .stat{min-width:0}
-.d .stat b{display:block;font-size:48px;font-weight:600;line-height:1;letter-spacing:-.03em;font-variant-numeric:proportional-nums;font-feature-settings:"pnum" 1,"tnum" 0;color:#fff;transform:translateX(-0.022em)}
+.d .stat b{display:block;font-size:48px;font-weight:600;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:#fff}
 .d .stat span{display:block;margin-top:8px;font-size:14px;line-height:1.3;font-weight:500;color:rgba(255,255,255,.88)}
 .d .hair{flex:none;width:1px;height:40px;margin:4px 22px 0;background:rgba(255,255,255,.2)}
 .stores.d p{margin-top:28px;font-size:15px;line-height:1.5;color:rgba(255,255,255,.88);max-width:none}
@@ -82,6 +82,10 @@
   .d .stats3 .stat{min-width:auto;padding:0}
   .d .stats3 .stat:nth-of-type(3){grid-column:auto;padding-left:0;margin-top:0}
   .d .stats3 .hair{display:none}
+  .d .stats3 .stat,
+  .d .stats3 .stat:first-child,
+  .d .stats3 .stat:nth-of-type(3){padding-left:calc(var(--cardpoints-marker) + var(--cardpoints-gap))}
+  .d .stat b{font-variant-numeric:proportional-nums;font-feature-settings:"pnum" 1,"tnum" 0;transform:translateX(-0.026em)}
 }
 @media(min-width:768px){
   .d .stats3 .stat{padding:0}
