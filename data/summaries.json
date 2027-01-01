@@ -80,15 +80,15 @@
   "florida": {
     "bullets": [
       {
-        "text": "Florida SNAP income standards and maximum allotments are effective October 1, 2026. Check your household size before you renew or reapply.",
+        "text": "Florida’s SNAP income limits and maximum allotments updated on Oct. 1, 2026. Check your household size against the current standards before you apply or recertify.",
         "label": "Income limits"
       },
       {
-        "text": "You can freeze your EBT card and block online or out of state transactions in ebtEDGE. Report a lost, stolen, damaged, or undelivered card right away.",
-        "label": "EBT security"
+        "text": "You can freeze your EBT card and block online or out of state transactions in ebtEDGE. Report a lost or stolen card right away and request a replacement.",
+        "label": "Card security"
       },
       {
-        "text": "Florida SNAP no longer covers soda, energy drinks, candy, or ultra processed shelf stable prepared desserts.",
+        "text": "Florida’s food restriction waiver is active. SNAP benefits cannot be used for soda, energy drinks, candy, or ultra processed shelf stable prepared desserts.",
         "label": "Healthy SNAP"
       },
       {
@@ -98,19 +98,23 @@
     ],
     "sources": [
       {
+        "url": "https://ffic.myflfamilies.com/manual/essfiles/31176.pdf#page=1",
+        "label": "Florida Standards"
+      },
+      {
         "url": "https://www.myflfamilies.com/services/public-assistance/electronic-benefits-transfer-card/",
-        "label": "Florida DCF"
+        "label": "Florida EBT"
       },
       {
         "url": "https://www.myflfamilies.com/services/public-assistance/ebt-transaction-protection",
-        "label": "Florida EBT"
+        "label": "EBT Security"
       },
       {
         "url": "https://healthysnap.myflfamilies.com/",
         "label": "Healthy SNAP"
       }
     ],
-    "updated_at": "2026-12-30T19:39:07.134+00:00",
+    "updated_at": "2026-12-31T19:54:16.305+00:00",
     "national_fallback": false,
     "scope": "state"
   },
@@ -191,12 +195,16 @@
   "louisiana": {
     "bullets": [
       {
-        "text": "Louisiana is under a SNAP food restriction waiver that excludes soft drinks, energy drinks, and candy.",
-        "label": "SNAP waiver"
+        "text": "Unused SNAP benefits now drop off the card after 9 months, even if the card was used during that time.",
+        "label": "Benefit timing"
       },
       {
-        "text": "FY 2027 D SNAP income standards and maximum allotments are now available for disaster response.",
-        "label": "D SNAP standards"
+        "text": "Louisiana offers card security features in the LifeInCheck app. Report a lost or stolen card right away.",
+        "label": "Card security"
+      },
+      {
+        "text": "Louisiana has an active SNAP food restriction waiver that limits soft drinks, energy drinks, and candy.",
+        "label": "Food waiver"
       },
       {
         "text": "Hot rotisserie chicken became SNAP eligible under federal law on December 23, 2026. Some stores may not accept it at checkout yet. Other hot foods are still not eligible.",
@@ -206,14 +214,10 @@
     "sources": [
       {
         "url": "https://www.fna.usda.gov/snap/waivers/foodrestriction/louisiana",
-        "label": "USDA waiver"
-      },
-      {
-        "url": "https://www.fna.usda.gov/snap/dsnap/state-agencies-partners-resources/income-eligibility-fy27",
-        "label": "USDA D SNAP"
+        "label": "USDA Waiver"
       }
     ],
-    "updated_at": "2026-12-30T19:40:43.419+00:00",
+    "updated_at": "2026-12-31T19:55:11.558+00:00",
     "national_fallback": false,
     "scope": "state"
   },
@@ -368,20 +372,20 @@
   "ohio": {
     "bullets": [
       {
-        "text": "You may qualify if your household gross monthly income is at or below 130% of the federal poverty guidelines.",
-        "label": "Income limit"
+        "text": "Most Ohio SNAP households qualify if gross monthly income is at or below 130% of federal poverty guidelines.",
+        "label": "SNAP Income Limit"
       },
       {
-        "text": "If your case is due for recertification, Ohio sends text or email reminders 35 to 45 days before the renewal deadline.",
-        "label": "Renewal timing"
+        "text": "Watch your mail for a renewal letter or request for information. Respond right away so your benefits do not stop.",
+        "label": "Renewal Notice"
       },
       {
-        "text": "Use the ConnectEBT app to lock your card when not shopping, and change your PIN right away if you suspect skimming.",
-        "label": "Card security"
+        "text": "You can lock or unlock your EBT card any time on ConnectEBT, in the app, or by phone.",
+        "label": "Card Security"
       },
       {
-        "text": "Ohio’s food restriction waiver starts April 1, 2027. It will restrict sugar sweetened beverages and all fountain drinks.",
-        "label": "Food waiver"
+        "text": "Ohio's food restriction waiver takes effect April 1, 2027. It restricts sugar sweetened beverages and all fountain drinks.",
+        "label": "Ohio Waiver"
       },
       {
         "text": "Hot rotisserie chicken became SNAP eligible under federal law on December 23, 2026. Some stores may not accept it at checkout yet. Other hot foods are still not eligible.",
@@ -394,19 +398,19 @@
         "label": "Ohio SNAP"
       },
       {
-        "url": "https://benefits.ohio.gov/home/news-and-events/all-news/onvp-automatic-messaging",
-        "label": "Ohio Renewals"
+        "url": "https://benefits.ohio.gov/help-center/stay-up-to-date",
+        "label": "Ohio Renew"
       },
       {
-        "url": "https://benefits.ohio.gov/help-center/scam-alerts",
-        "label": "Ohio Scam Alerts"
+        "url": "https://jfs.ohio.gov/about/communications/news/ohio-putting-more-snap-fraud-protections-in-place",
+        "label": "Ohio Fraud"
       },
       {
         "url": "https://www.fna.usda.gov/snap/waivers/foodrestriction/ohio",
-        "label": "USDA Waiver"
+        "label": "USDA Ohio"
       }
     ],
-    "updated_at": "2026-12-30T19:43:34.381+00:00",
+    "updated_at": "2026-12-31T19:56:14.478+00:00",
     "national_fallback": false,
     "scope": "state"
   },
@@ -450,16 +454,16 @@
   "tennessee": {
     "bullets": [
       {
-        "text": "Adults without dependents can get SNAP for only three months in three years unless they work, volunteer, or train at least 20 hours a week.",
-        "label": "Work Time Limit"
+        "text": "SNAP benefits load on a schedule tied to the last 2 digits of your Social Security number.",
+        "label": "Benefit timing"
       },
       {
-        "text": "Protect your EBT card and PIN. TDHS warns that skimming and other theft can steal SNAP benefits.",
-        "label": "EBT Security"
+        "text": "Watch for card skimming and fake apps. Lock your card when not using it and report suspicious activity fast.",
+        "label": "Card safety"
       },
       {
-        "text": "Tennessee has proposed a SNAP food restriction waiver for processed foods and drinks. If approved, it would start October 1, 2027.",
-        "label": "Food Waiver"
+        "text": "If your SNAP case is ending, complete your renewal before the due date to keep benefits going.",
+        "label": "Renewal reminder"
       },
       {
         "text": "Hot rotisserie chicken became SNAP eligible under federal law on December 23, 2026. Some stores may not accept it at checkout yet. Other hot foods are still not eligible.",
@@ -468,35 +472,39 @@
     ],
     "sources": [
       {
-        "url": "https://www.tn.gov/humanservices/for-families/supplemental-nutrition-assistance-program-snap/snap-abawd-information.html",
-        "label": "TN Work Rule"
-      },
-      {
         "url": "https://www.tn.gov/humanservices/for-families/supplemental-nutrition-assistance-program-snap/snap-electronic-benefit-transfer-ebt-cards.html",
-        "label": "TN EBT Cards"
+        "label": "TN EBT"
       },
       {
-        "url": "https://www.fna.usda.gov/snap/waivers/foodrestriction/tennessee",
-        "label": "USDA Waiver"
+        "url": "https://www.tn.gov/humanservices/for-families/supplemental-nutrition-assistance-program-snap.html",
+        "label": "TN SNAP"
+      },
+      {
+        "url": "https://www.tn.gov/content/dam/tn/human-services/documents/24.02%20SNAP%20Application%20Processing.pdf",
+        "label": "TN Policy"
       }
     ],
-    "updated_at": "2026-12-30T19:44:47.754+00:00",
+    "updated_at": "2026-12-31T19:56:45.563+00:00",
     "national_fallback": false,
     "scope": "state"
   },
   "texas": {
     "bullets": [
       {
-        "text": "Updated SNAP income limits and standard deductions took effect on Oct. 1, 2026.",
-        "label": "SNAP limits"
+        "text": "Renewal packets come before your SNAP period ends. Submit the renewal by the 15th of the last month to avoid a gap.",
+        "label": "Renew on time"
       },
       {
-        "text": "You can freeze or unfreeze your Lone Star Card in the Your Texas Benefits app and request a new card there.",
-        "label": "Card controls"
+        "text": "You can freeze or unfreeze your Lone Star Card in the Your Texas Benefits app. Call right away if your card is lost or stolen.",
+        "label": "Card safety"
       },
       {
-        "text": "Texas now bars SNAP purchases of candy and sweetened drinks at all SNAP retailers in the state.",
-        "label": "Food waiver"
+        "text": "Some adults must meet SNAP work rules to keep benefits. Working 20 hours a week or qualifying for an exemption can help you keep SNAP.",
+        "label": "Work rules"
+      },
+      {
+        "text": "Texas is restricting SNAP purchases of sweetened drinks and candy.",
+        "label": "SNAP waiver"
       },
       {
         "text": "Hot rotisserie chicken became SNAP eligible under federal law on December 23, 2026. Some stores may not accept it at checkout yet. Other hot foods are still not eligible.",
@@ -505,35 +513,39 @@
     ],
     "sources": [
       {
-        "url": "https://fhb.hhs.texas.gov/handbooks/texas-works-handbook/c-120-supplemental-nutrition-assistance-program",
-        "label": "Texas SNAP"
+        "url": "https://www.hhs.texas.gov/services/food/snap-food-benefits",
+        "label": "Texas HHS"
+      },
+      {
+        "url": "https://fhb.hhs.texas.gov/handbooks/texas-works-handbook/b-120-redeterminations",
+        "label": "Renewal rules"
       },
       {
         "url": "https://www.hhs.texas.gov/services/financial/lone-star-card",
-        "label": "Lone Star"
+        "label": "Lone Star Card"
       },
       {
-        "url": "https://www.hhs.texas.gov/services/food/snap-food-benefits/snap-purchase-restrictions",
-        "label": "TX restrictions"
+        "url": "https://www.hhs.texas.gov/services/food/snap-food-benefits/snap-work-rules",
+        "label": "SNAP work"
       }
     ],
-    "updated_at": "2026-12-30T19:44:56.337+00:00",
+    "updated_at": "2026-12-31T19:56:54.566+00:00",
     "national_fallback": false,
     "scope": "state"
   },
   "virginia": {
     "bullets": [
       {
-        "text": "Starting Nov. 1, 2026, SNAP in Virginia does not cover sweetened carbonated beverages, including soda and carbonated energy drinks.",
-        "label": "Healthy beverage update"
+        "text": "For Oct. 1, 2026 to Sept. 30, 2027, a household of 1 can have up to $1,729 gross monthly income and get up to $306 in SNAP.",
+        "label": "SNAP limits"
       },
       {
-        "text": "Use CommonHelp to check eligibility, report household changes, and manage your SNAP case online.",
-        "label": "Keep your case current"
+        "text": "Virginia is issuing new chip EBT cards. You can also lock and unlock your card in the ConnectEBT app when it is not in use.",
+        "label": "Card security"
       },
       {
-        "text": "Adults who can work must work, join a work activity, or meet an exemption to keep SNAP benefits.",
-        "label": "Work rules"
+        "text": "Sweetened carbonated beverages are not SNAP eligible in Virginia starting November 1, 2026. Your SNAP amount does not change.",
+        "label": "Beverage rule"
       },
       {
         "text": "Hot rotisserie chicken became SNAP eligible under federal law on December 23, 2026. Some stores may not accept it at checkout yet. Other hot foods are still not eligible.",
@@ -542,43 +554,35 @@
     ],
     "sources": [
       {
-        "url": "https://www.dss.virginia.gov/relief/food-assistance/snap/snap-healthy/snap-healthy-retailer-agreement/",
-        "label": "Healthy SNAP"
-      },
-      {
-        "url": "https://www.dss.virginia.gov/relief/food-assistance/snap/snap-healthy/frequently-asked-questions/",
-        "label": "SNAP FAQ"
-      },
-      {
-        "url": "https://www.dss.virginia.gov/relief/virginia-benefit-programs/commonhelp/",
-        "label": "CommonHelp VA"
-      },
-      {
         "url": "https://www.dss.virginia.gov/relief/food-assistance/snap/",
-        "label": "SNAP Rules"
+        "label": "Virginia SNAP"
       },
       {
-        "url": "https://www.dss.virginia.gov/relief/food-assistance/snap/snap-requirements-faqs/",
-        "label": "Work FAQs"
+        "url": "https://www.dss.virginia.gov/relief/food-assistance/ebt/",
+        "label": "Virginia EBT"
+      },
+      {
+        "url": "https://www.dss.virginia.gov/relief/food-assistance/snap/snap-healthy/",
+        "label": "Healthy SNAP"
       }
     ],
-    "updated_at": "2026-12-30T19:45:13.202+00:00",
+    "updated_at": "2026-12-31T19:57:12.269+00:00",
     "national_fallback": false,
     "scope": "state"
   },
   "washington": {
     "bullets": [
       {
-        "text": "Basic Food income limits update each Oct. 1. Your approval letter or Washington Connection shows the current limits for your household.",
-        "label": "Income limits"
-      },
-      {
-        "text": "Freeze your Quest card in ebtEDGE to block purchases, and call EBT Customer Service right away if benefits are stolen or your card is lost.",
-        "label": "EBT security"
-      },
-      {
-        "text": "Washington has a waiver for food bought with SNAP benefits that was lost in the winter storm power outages. The waiver runs through Jan. 11, 2027.",
+        "text": "A power outage waiver is active in 23 Washington counties and tribal lands through Jan. 11, 2027. Report food bought with SNAP that was lost in the storm within the waived period.",
         "label": "Storm waiver"
+      },
+      {
+        "text": "You can freeze your EBT card in ebtEDGE to block use until you unfreeze it. DSHS says never share your card number or account details by text.",
+        "label": "Protect EBT"
+      },
+      {
+        "text": "If you get a review form for Basic Food or a mid certification review, complete it by the 10th day of the next month. Missing it can stop benefits.",
+        "label": "Renew on time"
       },
       {
         "text": "Hot rotisserie chicken became SNAP eligible under federal law on December 23, 2026. Some stores may not accept it at checkout yet. Other hot foods are still not eligible.",
@@ -587,19 +591,23 @@
     ],
     "sources": [
       {
-        "url": "https://dshs.wa.gov/basic-food",
-        "label": "Basic Food"
-      },
-      {
-        "url": "https://www.dshs.wa.gov/family-food-and-housing-services/community-services-offices/services-we-offer/ebt-and-eft-make-getting-benefits-easier",
-        "label": "EBT Safety"
-      },
-      {
         "url": "https://www.fna.usda.gov/disaster/washington",
         "label": "USDA Waiver"
+      },
+      {
+        "url": "https://www.dshs.wa.gov/media/389/download?inline=#page=1",
+        "label": "DSHS EBT"
+      },
+      {
+        "url": "https://www.dshs.wa.gov/family-food-and-housing-services/food-assistance/basic-food-benefits/eligibility-reviews-and-mid-certification-reviews",
+        "label": "DSHS Reviews"
+      },
+      {
+        "url": "https://www.dshs.wa.gov/administrations-and-offices/dshs-administrations/economic-services-administration/latest-news",
+        "label": "DSHS Scam Alert"
       }
     ],
-    "updated_at": "2026-12-30T19:46:20.99+00:00",
+    "updated_at": "2026-12-31T19:57:21.709+00:00",
     "national_fallback": false,
     "scope": "state"
   }
